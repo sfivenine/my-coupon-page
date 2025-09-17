@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>优惠券详细信息</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="header">
+    <a href="#" class="back-btn">Back</a>
+    <h1>优惠券详细信息</h1>
+  </div>
+  <div class="coupon-hold">
+    <p>您现在持有 9 张该优惠券</p>
+  </div>
+  <div class="coupon-card">
+    <div class="coupon-logo">
+      <span>ECOFF</span>
+      <p>大丸心斋桥店</p>
+      <p>限定COUPON</p>
+    </div>
+    <div class="coupon-info">
+      <span class="like">我喜欢的</span>
+      <span class="event">事件/活动</span>
+      <h2>【大丸心斋桥店限定】エコフショッピングサポートクーポン￥500</h2>
+      <div class="validity">有效期：2025/09/11 ~ 2025/11/30</div>
+      <div class="use-condition">
+        <h3>使用条件</h3>
+        <p>全館で1レシート税込5,500円お買いあげごとに1枚ご利用いただけます。</p>
+        <p>（食品、レストラン、喫茶、一部ブランド・売場は対象外）</p>
+        <p>●ご利用期限：2025年11月30日（日）まで</p>
+        <p>ご利用の際は利用上の注意を必ずお読みください。</p>
+      </div>
+      <div class="store-info">
+        <h3>可使用该券的店铺</h3>
+        <p>大丸 心斋桥店</p>
+        <h3>不适用卖场</h3>
+        <a href="#">详情请见此</a>
+      </div>
+    </div>
+  </div>
+  <button class="show-coupon">显示优惠券</button>
+  <!-- 新增的模态框 -->
+  <div id="couponModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <p>请选择要使用的张数。</p>
+      <div class="count-control">
+        <button class="decrease">-</button>
+        <span id="couponCount">1</span>
+        <button class="increase">+</button>
+      </div>
+      <button class="confirm-btn">common_fix_button</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

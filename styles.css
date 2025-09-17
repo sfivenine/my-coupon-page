@@ -1,0 +1,196 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.header {
+  background-color: #fff;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: #333;
+  margin-right: 15px;
+}
+
+.coupon-hold {
+  background-color: #fff;
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.coupon-card {
+  background-color: #fff;
+  padding: 20px;
+  margin: 10px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+}
+
+.coupon-logo {
+  background-color: green;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.coupon-logo span {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.coupon-info .like,
+.coupon-info .event {
+  display: inline-block;
+  margin: 5px;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+
+.coupon-info .like {
+  background-color: #f0f0f0;
+  color: #666;
+}
+
+.coupon-info .event {
+  background-color: #ffcc00;
+  color: #333;
+}
+
+.validity {
+  background-color: #333;
+  color: #fff;
+  padding: 5px;
+  display: inline-block;
+  margin: 10px 0;
+  border-radius: 3px;
+}
+
+.use-condition,
+.store-info {
+  margin-top: 15px;
+}
+
+.show-coupon {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* 模态框样式 */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: 15% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.close {
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.count-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.decrease,
+.increase {
+  background-color: #eee;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#couponCount {
+  margin: 0 10px;
+  font-size: 18px;
+}
+
+.confirm-btn {
+  background-color: #333;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* 新增：手机端媒体查询（屏幕宽度 ≤ 768px 时生效） */
+@media (max-width: 768px) {
+  /* 调整头部内边距，更紧凑 */
+  .header {
+    padding: 10px;
+  }
+  /* 优惠券卡片内边距缩小，适应小屏幕 */
+  .coupon-card {
+    padding: 15px;
+    margin: 5px;
+  }
+  /* 优惠券logo文字缩小 */
+  .coupon-logo span {
+    font-size: 20px;
+  }
+  /* 操作按钮字体和内边距调整 */
+  .show-coupon,
+  .confirm-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+  /* 模态框内容宽度占比更大，更适配手机 */
+  .modal-content {
+    width: 90%;
+    max-width: 350px;
+    margin: 20% auto; /* 垂直位置调整，更居中 */
+  }
+  /* 模态框内计数文字缩小 */
+  #couponCount {
+    font-size: 16px;
+  }
+  /* 调整“喜欢”“活动”标签的内边距，更紧凑 */
+  .coupon-info .like,
+  .coupon-info .event {
+    padding: 2px 6px;
+    font-size: 12px;
+  }
+  /* 有效期标签内边距缩小 */
+  .validity {
+    padding: 3px;
+    font-size: 14px;
+  }
+}
